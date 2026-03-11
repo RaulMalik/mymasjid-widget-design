@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4A4467622CF77CEF000A8B6C /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4A4467612CF77CEF000A8B6C /* WidgetKit.framework */; };
+		4A4467642CF77CEF000A8B6C /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4A4467632CF77CEF000A8B6C /* SwiftUI.framework */; };
+		4A44676F2CF77CF1000A8B6C /* MasjidWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4A44675F2CF77CEF000A8B6C /* MasjidWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4AEB5A2A2F60EEEF00C7A774 /* readme.md in Resources */ = {isa = PBXBuildFile; fileRef = 4AEB5A292F60EEE900C7A774 /* readme.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		4A44673F2CF77C51000A8B6C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,13 +28,80 @@
 			remoteGlobalIDString = 4A44672D2CF77C4F000A8B6C;
 			remoteInfo = MyMasjid;
 		};
+		4A44676D2CF77CF1000A8B6C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4A4467262CF77C4F000A8B6C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4A44675E2CF77CEF000A8B6C;
+			remoteInfo = MasjidWidgetExtension;
+		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		4A4467742CF77CF1000A8B6C /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4A44676F2CF77CF1000A8B6C /* MasjidWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		4A2FD4CC2F007B0800A4DB0A /* MasjidWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MasjidWidgetExtension.entitlements; sourceTree = "<group>"; };
 		4A44672E2CF77C4F000A8B6C /* MyMasjid.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyMasjid.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4A44673E2CF77C51000A8B6C /* MyMasjidTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyMasjidTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		4A4467482CF77C51000A8B6C /* MyMasjidUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyMasjidUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A44675F2CF77CEF000A8B6C /* MasjidWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MasjidWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A4467612CF77CEF000A8B6C /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		4A4467632CF77CEF000A8B6C /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		4AEB5A292F60EEE900C7A774 /* readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = readme.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		4A4467702CF77CF1000A8B6C /* Exceptions for "MasjidWidget" folder in "MasjidWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 4A44675E2CF77CEF000A8B6C /* MasjidWidgetExtension */;
+		};
+		4AEB5A372F60F2FD00C7A774 /* Exceptions for "images" folder in "MasjidWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				app_map.png,
+				app_selection.png,
+				app_timetable.png,
+				banner.png,
+				colors/0B6E4F.svg,
+				colors/00BFFF.svg,
+				colors/0f2027.svg,
+				colors/2c5364.svg,
+				colors/4DA0FF.svg,
+				colors/90E9FF.svg,
+				colors/5826C5.svg,
+				colors/102654.svg,
+				colors/B8FFCE.svg,
+				colors/FF6E54.svg,
+				colors/FFC9A9.svg,
+				colors/FFD07E.svg,
+				ios26_clear.png,
+				ios26_default.png,
+				large.png,
+				lockscreen_circular.png,
+				lockscreen_detailed.png,
+				lockscreen_simple.png,
+				medium.png,
+				small.png,
+				widgets_overview.png,
+			);
+			target = 4A44675E2CF77CEF000A8B6C /* MasjidWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		4A4467302CF77C4F000A8B6C /* MyMasjid */ = {
@@ -35,14 +109,20 @@
 			path = MyMasjid;
 			sourceTree = "<group>";
 		};
-		4A4467412CF77C51000A8B6C /* MyMasjidTests */ = {
+		4A4467652CF77CEF000A8B6C /* MasjidWidget */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MyMasjidTests;
+			exceptions = (
+				4A4467702CF77CF1000A8B6C /* Exceptions for "MasjidWidget" folder in "MasjidWidgetExtension" target */,
+			);
+			path = MasjidWidget;
 			sourceTree = "<group>";
 		};
-		4A44674B2CF77C51000A8B6C /* MyMasjidUITests */ = {
+		4AEB5A2B2F60F2E100C7A774 /* images */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MyMasjidUITests;
+			exceptions = (
+				4AEB5A372F60F2FD00C7A774 /* Exceptions for "images" folder in "MasjidWidgetExtension" target */,
+			);
+			path = images;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,15 +149,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		4A44675C2CF77CEF000A8B6C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A4467642CF77CEF000A8B6C /* SwiftUI.framework in Frameworks */,
+				4A4467622CF77CEF000A8B6C /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		4A4467252CF77C4F000A8B6C = {
 			isa = PBXGroup;
 			children = (
+				4AEB5A2B2F60F2E100C7A774 /* images */,
+				4AEB5A292F60EEE900C7A774 /* readme.md */,
+				4A2FD4CC2F007B0800A4DB0A /* MasjidWidgetExtension.entitlements */,
 				4A4467302CF77C4F000A8B6C /* MyMasjid */,
-				4A4467412CF77C51000A8B6C /* MyMasjidTests */,
-				4A44674B2CF77C51000A8B6C /* MyMasjidUITests */,
+				4A4467652CF77CEF000A8B6C /* MasjidWidget */,
+				4A4467602CF77CEF000A8B6C /* Frameworks */,
 				4A44672F2CF77C4F000A8B6C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +180,18 @@
 				4A44672E2CF77C4F000A8B6C /* MyMasjid.app */,
 				4A44673E2CF77C51000A8B6C /* MyMasjidTests.xctest */,
 				4A4467482CF77C51000A8B6C /* MyMasjidUITests.xctest */,
+				4A44675F2CF77CEF000A8B6C /* MasjidWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		4A4467602CF77CEF000A8B6C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4A4467612CF77CEF000A8B6C /* WidgetKit.framework */,
+				4A4467632CF77CEF000A8B6C /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +204,12 @@
 				4A44672A2CF77C4F000A8B6C /* Sources */,
 				4A44672B2CF77C4F000A8B6C /* Frameworks */,
 				4A44672C2CF77C4F000A8B6C /* Resources */,
+				4A4467742CF77CF1000A8B6C /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				4A44676E2CF77CF1000A8B6C /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				4A4467302CF77C4F000A8B6C /* MyMasjid */,
@@ -130,9 +234,6 @@
 			dependencies = (
 				4A4467402CF77C51000A8B6C /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				4A4467412CF77C51000A8B6C /* MyMasjidTests */,
-			);
 			name = MyMasjidTests;
 			packageProductDependencies = (
 			);
@@ -153,15 +254,35 @@
 			dependencies = (
 				4A44674A2CF77C51000A8B6C /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				4A44674B2CF77C51000A8B6C /* MyMasjidUITests */,
-			);
 			name = MyMasjidUITests;
 			packageProductDependencies = (
 			);
 			productName = MyMasjidUITests;
 			productReference = 4A4467482CF77C51000A8B6C /* MyMasjidUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		4A44675E2CF77CEF000A8B6C /* MasjidWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4A4467712CF77CF1000A8B6C /* Build configuration list for PBXNativeTarget "MasjidWidgetExtension" */;
+			buildPhases = (
+				4A44675B2CF77CEF000A8B6C /* Sources */,
+				4A44675C2CF77CEF000A8B6C /* Frameworks */,
+				4A44675D2CF77CEF000A8B6C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				4A4467652CF77CEF000A8B6C /* MasjidWidget */,
+				4AEB5A2B2F60F2E100C7A774 /* images */,
+			);
+			name = MasjidWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = MasjidWidgetExtension;
+			productReference = 4A44675F2CF77CEF000A8B6C /* MasjidWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -184,6 +305,9 @@
 						CreatedOnToolsVersion = 16.1;
 						TestTargetID = 4A44672D2CF77C4F000A8B6C;
 					};
+					4A44675E2CF77CEF000A8B6C = {
+						CreatedOnToolsVersion = 16.1;
+					};
 				};
 			};
 			buildConfigurationList = 4A4467292CF77C4F000A8B6C /* Build configuration list for PBXProject "MyMasjid" */;
@@ -203,6 +327,7 @@
 				4A44672D2CF77C4F000A8B6C /* MyMasjid */,
 				4A44673D2CF77C51000A8B6C /* MyMasjidTests */,
 				4A4467472CF77C51000A8B6C /* MyMasjidUITests */,
+				4A44675E2CF77CEF000A8B6C /* MasjidWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -226,6 +351,14 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A44675D2CF77CEF000A8B6C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4AEB5A2A2F60EEEF00C7A774 /* readme.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -253,6 +386,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		4A44675B2CF77CEF000A8B6C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +405,11 @@
 			isa = PBXTargetDependency;
 			target = 4A44672D2CF77C4F000A8B6C /* MyMasjid */;
 			targetProxy = 4A4467492CF77C51000A8B6C /* PBXContainerItemProxy */;
+		};
+		4A44676E2CF77CF1000A8B6C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4A44675E2CF77CEF000A8B6C /* MasjidWidgetExtension */;
+			targetProxy = 4A44676D2CF77CF1000A8B6C /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -393,10 +538,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MyMasjid/MyMasjid.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"MyMasjid/Preview Content\"";
-				DEVELOPMENT_TEAM = E4KT2PZRJP;
+				DEVELOPMENT_TEAM = 88Y7CDYTTB;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -404,6 +550,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -411,6 +558,10 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = raulmalik.MyMasjid;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -422,10 +573,11 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MyMasjid/MyMasjid.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"MyMasjid/Preview Content\"";
-				DEVELOPMENT_TEAM = E4KT2PZRJP;
+				DEVELOPMENT_TEAM = 88Y7CDYTTB;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -433,6 +585,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -440,6 +593,10 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = raulmalik.MyMasjid;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -450,14 +607,17 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = E4KT2PZRJP;
+				DEVELOPMENT_TEAM = 88Y7CDYTTB;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = raulmalik.MyMasjidTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -469,14 +629,17 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = E4KT2PZRJP;
+				DEVELOPMENT_TEAM = 88Y7CDYTTB;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = raulmalik.MyMasjidTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -489,8 +652,9 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = E4KT2PZRJP;
+				DEVELOPMENT_TEAM = 88Y7CDYTTB;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = raulmalik.MyMasjidUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -506,8 +670,9 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = E4KT2PZRJP;
+				DEVELOPMENT_TEAM = 88Y7CDYTTB;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = raulmalik.MyMasjidUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -515,6 +680,74 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = MyMasjid;
+			};
+			name = Release;
+		};
+		4A4467722CF77CF1000A8B6C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = MasjidWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88Y7CDYTTB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MasjidWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MasjidWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = raulmalik.MyMasjid.MasjidWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4A4467732CF77CF1000A8B6C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = MasjidWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 88Y7CDYTTB;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MasjidWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MasjidWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = raulmalik.MyMasjid.MasjidWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -553,6 +786,15 @@
 			buildConfigurations = (
 				4A4467592CF77C51000A8B6C /* Debug */,
 				4A44675A2CF77C51000A8B6C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4A4467712CF77CF1000A8B6C /* Build configuration list for PBXNativeTarget "MasjidWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4A4467722CF77CF1000A8B6C /* Debug */,
+				4A4467732CF77CF1000A8B6C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
